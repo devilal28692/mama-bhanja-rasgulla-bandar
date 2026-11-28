@@ -19,7 +19,7 @@ function Sweets() {
           <p>Soft and juicy Bengali rasgulla.</p>
           <h4>₹120.00 / piece</h4>
           <button><a
-  href="https://wa.me/+919272692380?text=I%20want%20to%20order%20Rasgulla"
+  href="https://wa.me/+919772692380?text=I%20want%20to%20order%20Rasgulla"
   className="order-button"
   target="_blank"
 >
