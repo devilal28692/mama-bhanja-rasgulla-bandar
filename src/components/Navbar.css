@@ -1,0 +1,154 @@
+/* Main Navbar */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: white;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    position: relative;
+    position: sticky;
+    top: 0;
+    z-index: 9999;
+}
+
+
+/* Logo */
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #7c2d12;
+}
+
+.logo span {
+    color: #c2410c;
+}
+
+
+/* Navigation Links */
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #7c2d12;
+    font-size: 16px;
+    transition: 0.3s;
+    position: relative;
+}
+
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background-color: #c2410c;
+    left: 0;
+    bottom: -5px;
+    transition: width 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #c2410c;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+
+}
+.nav-links a:hover {
+    color: #c2410c;
+}
+
+/* Order Button */
+.nav-button {
+    background-color: #c2410c;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+}
+.nav-button:hover {
+    background-color: #9a3412;
+}
+
+/* Hamburger Button */
+.menu-toggle {
+    display: none;
+    font-size: 28px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    color: #c2410c;
+}
+
+/* Tablet and Mobile */
+@media (max-width: 768px) {
+    .navbar {
+        padding: 18px 5%;
+    }
+    
+    .logo {
+        font-size: 20px;
+    }
+    
+    .menu-toggle {
+        display: block;
+    }
+    
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: white;
+        padding: 20px 0;
+        gap: 20px;
+        box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+        z-index: 1000;
+    }
+    
+    .nav-links.active {
+        display: flex;
+    }
+    
+    .nav-links a {
+        font-size: 16px;
+    }
+    
+    .nav-button {
+        padding: 10px 15px;
+        font-size: 13px;
+    }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+    .navbar {
+        padding: 16px 4%;
+    }
+    
+    .logo {
+        font-size: 19px;
+    }
+    
+    .menu-toggle {
+        font-size: 26px;
+    }
+}
